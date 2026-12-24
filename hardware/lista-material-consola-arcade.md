@@ -4,11 +4,11 @@ Base: Raspberry Pi Zero 2 W + Arduino Esplora
 Pantalla: 3,5 pulgadas 4:3
 Carcasa: monobloque impresa en 3D, con gatillos traseros L/R
 
-Total orientativo imprescindible: 105-145 EUR, sin filamento
+Total orientativo imprescindible: 85-120 EUR, sin filamento
 
 ## Imprescindible
 
-- [ ] **Pantalla**: Waveshare 3.5inch HDMI LCD (E), 640x480 IPS, ref. 21915 (50-62 EUR)
+- [ ] **Pantalla**: Panel IPS 3,5 pulgadas 640x480 + placa HDMI PCB800850 USB-C, AliExpress (30,39 EUR)
 - [ ] **Cable de vídeo**: Mini-HDMI a HDMI plano, 10-15 cm, conectores acodados si puede ser (6-10 EUR)
 - [ ] **Cable Esplora**: Adaptador micro-USB OTG a USB-A hembra + cable USB-A a micro-USB corto (5-8 EUR)
 - [ ] **Batería**: LiPo plana 3,7 V, 3000-4000 mAh, tipo 503759 o similar (12-18 EUR)
@@ -30,6 +30,6 @@ Total orientativo imprescindible: 105-145 EUR, sin filamento
 ## Notas
 
 - No comprar todavía: ventilador, DAC de audio, botones arcade grandes.
-- El audio sale del jack de la pantalla al amplificador PAM8403.
+- La pantalla no tiene jack de audio: sonido por PWM con filtro o USB, al PAM8403.
 - Los gatillos L/R se conectan a las entradas TinkerKit de la Esplora.
 - Imprimir primero una plantilla de la tapa frontal en PLA antes de la carcasa final en PETG.

@@ -31,7 +31,7 @@ corregir los agujeros antes de imprimir la carcasa completa.
 
 Imprimir en PETG. Montar en este orden:
 
-1. Pantalla en la tapa frontal
+1. Panel en la tapa frontal, con marco que lo sujete sin presionar el cristal, y placa PCB800850 detrás
 2. Raspberry Pi Zero 2 W detras de la pantalla, con disipador
 3. Esplora en la parte inferior
 4. Batería plana tras la Esplora, fijada con cinta de doble cara

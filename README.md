@@ -1,6 +1,6 @@
 # Esplora Arcade Handheld
 
-[Render del diseño monobloque escogido](images/render-monobloque.webp)
+![Render del diseño monobloque escogido](images/render-monobloque.jpg)
 
 Consola portátil arcade casera construida con una **Raspberry Pi Zero 2 W** y un **Arduino Esplora** reutilizado como mando.
 
@@ -11,7 +11,7 @@ La idea es aprovechar lo que ya trae la Esplora — joystick analógico, cuatro 
 ## Características previstas
 
 - Raspberry Pi Zero 2 W con RetroPie o Batocera
-- Pantalla IPS HDMI de 3,5 pulgadas, 640x480, formato 4:3
+- Pantalla IPS HDMI de 3,5 pulgadas, 640x480, formato 4:3, panel con placa controladora PCB800850
 - Arduino Esplora como mando USB HID, sin soldar botones de acción
 - Joystick analógico usado como cruceta digital con zona muerta
 - Cuatro botones de acción y gatillos traseros L/R añadidos

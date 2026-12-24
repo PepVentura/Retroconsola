@@ -1,10 +1,10 @@
 # Lista de material
 
-Total orientativo imprescindible: 105-145 EUR, sin filamento.
+Total orientativo imprescindible: 85-120 EUR, sin filamento.
 
 ## Imprescindible
 
-- [ ] **Pantalla**: Waveshare 3.5inch HDMI LCD (E), 640x480 IPS, ref. 21915 (50-62 EUR)
+- [ ] **Pantalla**: panel IPS 3,5 pulgadas 640x480 54 pines + placa controladora HDMI PCB800850, alimentación USB-C, AliExpress (30,39 EUR). Elegida frente a la Waveshare 3.5inch HDMI LCD (E) por coste
 - [ ] **Cable de vídeo**: Mini-HDMI a HDMI plano, 10-15 cm (6-10 EUR)
 - [ ] **Cable Esplora**: adaptador micro-USB OTG a USB-A hembra + cable USB-A a micro-USB corto (5-8 EUR)
 - [ ] **Batería**: LiPo plana 3,7 V, 3000-4000 mAh, tipo 503759 o similar (12-18 EUR)
@@ -31,6 +31,5 @@ Total orientativo imprescindible: 105-145 EUR, sin filamento.
 
 ## No comprar todavía
 
-Ventilador, DAC de audio y botones arcade grandes. La Zero 2 W con
-disipador y ventilación pasiva es suficiente, y el audio sale del jack
-de la propia pantalla.
+Ventilador y botones arcade grandes. La Zero 2 W con disipador y
+ventilación pasiva es suficiente.

@@ -2,8 +2,9 @@
 
 ## Vídeo
 
-Raspberry Pi Zero 2 W (mini-HDMI) -> cable plano corto -> pantalla
-Waveshare 3.5inch HDMI LCD (E).
+Raspberry Pi Zero 2 W (mini-HDMI) -> cable plano corto -> placa
+controladora HDMI PCB800850 -> panel IPS 3,5 pulgadas 640x480 por
+cable plano FPC de 54 pines.
 
 La pantalla se alimenta a 5 V desde la misma línea que alimenta la Pi.
 
@@ -17,8 +18,12 @@ teclado USB HID. RetroPie y Batocera la detectan sin drivers.
 
 ## Audio
 
-Salida de auriculares de la pantalla -> amplificador PAM8403 ->
-altavoz de 28 mm.
+La pantalla elegida no tiene jack de audio. Opciones:
+
+- Audio PWM de la Pi por GPIO, con filtro RC sencillo -> PAM8403
+- Tarjeta de sonido USB mini -> PAM8403
+
+PAM8403 -> altavoz de 28 mm.
 
 El deslizador inferior de la Esplora se usa como control de volumen
 por software.
