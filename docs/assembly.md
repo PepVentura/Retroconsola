@@ -1,47 +1,62 @@
 # Montaje
 
-Orden recomendado: primero la electrónica en la mesa, después la carcasa.
+Orden: electrónica en la mesa, medidas, plantilla y carcasa.
 
-## 1. Prototipo en mesa
+## 1. Mando
 
-1. Subir el sketch de `software/esplora-controller/` a la Esplora.
-2. Conectar la Esplora a la Zero 2 W con el adaptador OTG.
-3. Conectar la pantalla por HDMI y alimentarla a 5 V.
-4. Arrancar RetroPie o Batocera y comprobar menu, juego y audio.
+1. Subir el sketch a la Esplora con `START_COIN_INSTALLED` en `false`.
+2. Probarla en un PC: ejes, cuatro botones, Start y Coin.
+3. Conectar los cuatro botones añadidos siguiendo
+   [conexiones](wiring.md).
+4. Cambiar la opción a `true`, volver a subirlo y probar los ocho botones.
 
-## 2. Medidas
+## 2. Pantalla
 
-Medir con calibre la posición exacta en la Esplora de:
+1. Sin corriente, insertar el cable plano recto y hasta el fondo, y cerrar
+   la pestaña. No doblarlo en ángulo vivo.
+2. Conectarla a la Pi y alimentarla a 5 V.
+3. Comprobar 640x480 y mirar desde todos los lados. Si los colores se
+   invierten al inclinarla, el panel no es IPS.
 
-- Centro del joystick
-- Centro de los cuatro botones
-- Deslizador inferior
-- Conector micro-USB
-- Taladros o bordes de la placa
+## 3. Consola completa en mesa
 
-La placa mide 164 x 60 mm, pero la carcasa necesita las posiciones
-reales de los controles.
+1. Añadir audio, volumen y botón de apagado según [software](software.md).
+2. Alimentar todo con la IP5306 y la batería.
+3. Medir y apuntar:
 
-## 3. Plantilla impresa
+| Prueba | Resultado |
+| --- | --- |
+| Consumo a 5 V, en el menú | |
+| Consumo a 5 V, jugando, con brillo y volumen al máximo | |
+| Autonomía | |
+| Temperatura tras 30 minutos de juego | |
+| ¿Se reinicia al enchufar el cargador? | |
+| ¿Se reinicia al desenchufarlo? | |
 
-Imprimir solo la tapa frontal en PLA, presentarla sobre la Esplora y
-corregir los agujeros antes de imprimir la carcasa completa.
+El consumo máximo debe quedar claramente por debajo de 2 A.
 
-## 4. Carcasa final
+## 4. Medidas y plantilla
 
-Imprimir en PETG. Montar en este orden:
+1. Completar las tablas de [carcasa](../case/README.md).
+2. Imprimir solo la tapa frontal en PLA.
+3. Presentar la Esplora y la pantalla, y corregir los agujeros.
 
-1. Panel en la tapa frontal, con marco que lo sujete sin presionar el cristal, y placa PCB800850 detrás
-2. Raspberry Pi Zero 2 W detras de la pantalla, con disipador
-3. Esplora en la parte inferior
-4. Batería plana tras la Esplora, fijada con cinta de doble cara
-5. Placa de carga con el USB-C accesible desde el borde inferior
-6. Amplificador y altavoz
-7. Gatillos L/R y su cableado
+## 5. Carcasa final
+
+Imprimir en PETG. Orden provisional, según el corte lateral:
+
+1. Panel en la tapa frontal, con un marco que lo sujete sin presionar el
+   cristal
+2. Esplora
+3. Placa PCB800850 de la pantalla y Raspberry Pi, con disipador
+4. Placa de carga, con el USB-C accesible
+5. Amplificador y altavoz
+6. Gatillos L/R, Start, Coin, apagado e interruptor
+7. Batería, en un hueco propio y sin tornillos ni bordes que la toquen
 8. Tapa trasera con ventilación y tapa de batería atornillada
 
-## 5. Prueba final
+## 6. Prueba final
 
-- Autonomia y temperatura tras 30 minutos de juego
-- Que ningun cable presione la batería
-- Que la carcasa cierre sin forzar la pantalla
+- Ningún cable ni pieza presiona la batería.
+- La carcasa cierra sin forzar la pantalla ni su cable plano.
+- Se repiten autonomía y temperatura con la carcasa cerrada.
