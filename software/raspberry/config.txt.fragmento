@@ -1,0 +1,13 @@
+# Añadir al final de /boot/config.txt (imagen RetroPie 4.8)
+# Antes, comentar la línea "dtparam=audio=on" si existe.
+
+# Pantalla 640x480 a 60 Hz
+hdmi_force_hotplug=1
+hdmi_group=2
+hdmi_mode=4
+
+# Audio I2S: amplificador MAX98357A
+dtoverlay=hifiberry-dac
+
+# Botón de apagado entre GPIO 3 (pin 5) y GND (pin 6)
+dtoverlay=gpio-shutdown

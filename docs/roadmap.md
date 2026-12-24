@@ -2,16 +2,17 @@
 
 - [x] Elegir placa: Raspberry Pi Zero 2 W
 - [x] Elegir mando: Arduino Esplora reutilizado
-- [x] Elegir pantalla: 3,5 pulgadas 4:3 HDMI 640x480
+- [x] Elegir pantalla: panel IPS de 3,5 pulgadas, 640x480, con placa mini-HDMI
 - [x] Elegir diseño: monobloque con gatillos traseros
-- [ ] Comprar el material imprescindible
-- [ ] Sketch de la Esplora probado en la Pi
+- [x] Escribir el sketch como gamepad USB, con volumen
+- [ ] Comprar el resto del material
+- [ ] Probar el sketch en la Esplora
+- [ ] Conectar L, R, Start y Coin
 - [ ] Prototipo funcionando en mesa
-- [ ] Medir posiciones de controles de la Esplora
-- [ ] Modelo parametrico de la carcasa en OpenSCAD
+- [ ] Medir consumo, autonomía y temperatura
+- [ ] Medir controles y grosores
+- [ ] Corte lateral con todos los componentes
+- [ ] Modelo paramétrico de la carcasa en OpenSCAD
 - [ ] Plantilla frontal impresa y corregida
 - [ ] Carcasa final en PETG
-- [ ] Gatillos L/R cableados y mapeados
-- [ ] Volumen con el deslizador
-- [ ] Prueba de autonomía y temperatura
-- [ ] Fotos y video del resultado
+- [ ] Fotos y vídeo del resultado
